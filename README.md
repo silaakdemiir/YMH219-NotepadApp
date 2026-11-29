@@ -13,7 +13,7 @@ Notları bilgisayarda kalıcı olarak saklayan basit bir Windows Forms not defte
 ## Kurulum ve Çalıştırma
 
 1. Repoyu klonlayın: `git clone https://github.com/silaakdemiir/YMH219-NotepadApp.git`
-2. `NotepadApp.sln` dosyasını Visual Studio ile açın.
+2. `NotepadApp.slnx` dosyasını Visual Studio ile açın.
 3. **F5** tuşuna basarak çalıştırın.
 
 ## Temel Özellikler
