@@ -5,7 +5,7 @@ Notları bilgisayarda kalıcı olarak saklayan basit bir Windows Forms not defte
 ## Kullanılan Teknolojiler
 
 - C#
-- .NET [8.0 veya 10.0, hangisini seçtiysen]
+- .NET 10.0
 - Windows Forms
 - System.Text.Json (ek NuGet paketi gerekmez)
 - Visual Studio
